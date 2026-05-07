@@ -1,0 +1,15 @@
+La terminal es una herramienta muy importante para un desarrollador porque permite trabajar de manera más rápida y organizada dentro de un proyecto.
+
+Con la terminal podemos crear carpetas, archivos y movernos entre directorios fácilmente.
+
+También ayuda a ahorrar tiempo al ejecutar comandos directamente sin depender de programas gráficos.
+
+Además, muchas herramientas de programación funcionan desde la terminal, como Git y Node.js.
+
+Aprender a usarla mejora las habilidades técnicas y hace más eficiente el trabajo.
+
+La terminal también permite tener mayor control sobre los archivos del sistema y la organización del proyecto.
+
+Muchos desarrolladores profesionales utilizan la terminal diariamente para trabajar de manera más rápida y precisa.
+
+Por eso es fundamental aprender a utilizarla correctamente desde el inicio de la formación como programador.
